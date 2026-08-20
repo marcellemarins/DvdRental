@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DvdRental.Tests/DvdRental.Tests.csproj" />
+  <Project Path="DvdRental/DvdRental.csproj" />
+</Solution>

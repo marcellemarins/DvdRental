@@ -1,0 +1,6 @@
+@DvdRental_HostAddress = http://localhost:5038
+
+GET {{DvdRental_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
